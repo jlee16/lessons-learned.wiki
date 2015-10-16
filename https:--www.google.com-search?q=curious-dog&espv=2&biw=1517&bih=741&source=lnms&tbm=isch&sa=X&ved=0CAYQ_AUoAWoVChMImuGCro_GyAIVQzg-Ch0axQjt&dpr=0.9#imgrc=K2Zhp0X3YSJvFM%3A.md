@@ -1,1 +1,0 @@
-![](https://www.google.com/search?q=curious+dog&espv=2&biw=1517&bih=741&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMImuGCro_GyAIVQzg-Ch0axQjt&dpr=0.9#imgrc=K2Zhp0X3YSJvFM%3A)
