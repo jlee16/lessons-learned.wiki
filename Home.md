@@ -1,1 +1,1 @@
-http://www.rbcpetclinic.com/site/wp-content/uploads/2012/02/dog-question-mark-curious.gif
+![](http://www.rbcpetclinic.com/site/wp-content/uploads/2012/02/dog-question-mark-curious.gif)
